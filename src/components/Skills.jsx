@@ -1,0 +1,121 @@
+import React from 'react';
+import { Server, Database, Sparkles, CheckCircle2, GitBranch, Layout } from 'lucide-react';
+
+export default function Skills() {
+  return (
+    <section id="skills" className="space-y-6 pt-6">
+      <div className="flex items-center gap-2">
+        <span className="text-xs font-mono font-semibold tracking-wider text-indigo-600 dark:text-indigo-400 uppercase">03 // Technical Stack</span>
+        <div className="h-px bg-slate-200 dark:bg-dark-border flex-1"></div>
+      </div>
+
+      <div className="space-y-2">
+        <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">Skills & Tech Ecosystem</h2>
+        <p className="text-sm text-slate-500 dark:text-slate-400">Tools, languages, databases, and environments I use to build production systems.</p>
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        
+        {/* Skill Card 1: Backend (Core) */}
+        <div className="p-6 rounded-2xl bg-white dark:bg-dark-card border border-slate-200 dark:border-dark-border hover:border-indigo-500/50 transition-all shadow-sm card-hover">
+          <div className="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/60 flex items-center justify-center text-indigo-600 dark:text-indigo-400 mb-4">
+            <Server className="w-5 h-5" />
+          </div>
+          <h3 className="text-base font-bold text-slate-900 dark:text-white mb-2">Backend Development</h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">Core strengths in enterprise server-side development and API architecture.</p>
+          <div className="flex flex-wrap gap-1.5">
+            <span className="skill-tag">PHP</span>
+            <span className="skill-tag font-semibold text-indigo-600 dark:text-indigo-400">Laravel</span>
+            <span className="skill-tag">RESTful APIs</span>
+            <span className="skill-tag">API Authentication</span>
+            <span className="skill-tag">Validation Rules</span>
+            <span className="skill-tag">Middleware</span>
+          </div>
+        </div>
+
+        {/* Skill Card 2: Databases */}
+        <div className="p-6 rounded-2xl bg-white dark:bg-dark-card border border-slate-200 dark:border-dark-border hover:border-indigo-500/50 transition-all shadow-sm card-hover">
+          <div className="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 flex items-center justify-center text-emerald-600 dark:text-emerald-400 mb-4">
+            <Database className="w-5 h-5" />
+          </div>
+          <h3 className="text-base font-bold text-slate-900 dark:text-white mb-2">Databases & Storage</h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">Relational schema design, normalization, queries, and optimization.</p>
+          <div className="flex flex-wrap gap-1.5">
+            <span className="skill-tag font-semibold text-emerald-600 dark:text-emerald-400">MySQL</span>
+            <span className="skill-tag font-semibold text-emerald-600 dark:text-emerald-400">PostgreSQL</span>
+            <span className="skill-tag">Eloquent ORM</span>
+            <span className="skill-tag">Migrations</span>
+            <span className="skill-tag">Indexing</span>
+            <span className="skill-tag">Data Integrity</span>
+          </div>
+        </div>
+
+        {/* Skill Card 3: AI & Next-Gen Tooling */}
+        <div className="p-6 rounded-2xl bg-white dark:bg-dark-card border border-slate-200 dark:border-dark-border hover:border-indigo-500/50 transition-all shadow-sm card-hover">
+          <div className="w-10 h-10 rounded-xl bg-violet-50 dark:bg-violet-950/60 border border-violet-200 dark:border-violet-800/60 flex items-center justify-center text-violet-600 dark:text-violet-400 mb-4">
+            <Sparkles className="w-5 h-5" />
+          </div>
+          <h3 className="text-base font-bold text-slate-900 dark:text-white mb-2">AI-Assisted Engineering</h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">Integrating AI workflows, MCP architectures, and intelligent tools.</p>
+          <div className="flex flex-wrap gap-1.5">
+            <span className="skill-tag font-semibold text-violet-600 dark:text-violet-400">MCP Platform</span>
+            <span className="skill-tag">AI-Assisted Coding</span>
+            <span className="skill-tag">AI Models</span>
+            <span className="skill-tag">Prompt Engineering</span>
+            <span className="skill-tag">Workflow Automation</span>
+          </div>
+        </div>
+
+        {/* Skill Card 4: API Testing & QA */}
+        <div className="p-6 rounded-2xl bg-white dark:bg-dark-card border border-slate-200 dark:border-dark-border hover:border-indigo-500/50 transition-all shadow-sm card-hover">
+          <div className="w-10 h-10 rounded-xl bg-amber-50 dark:bg-amber-950/60 border border-amber-200 dark:border-amber-800/60 flex items-center justify-center text-amber-600 dark:text-amber-400 mb-4">
+            <CheckCircle2 className="w-5 h-5" />
+          </div>
+          <h3 className="text-base font-bold text-slate-900 dark:text-white mb-2">Testing & Debugging</h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">API contracts, payload verification, and error diagnostics.</p>
+          <div className="flex flex-wrap gap-1.5">
+            <span className="skill-tag font-semibold text-amber-600 dark:text-amber-400">Postman</span>
+            <span className="skill-tag">REST API Testing</span>
+            <span className="skill-tag">Software Testing</span>
+            <span className="skill-tag">Bug Analysis</span>
+            <span className="skill-tag">API Documentation</span>
+          </div>
+        </div>
+
+        {/* Skill Card 5: Version Control & DevOps */}
+        <div className="p-6 rounded-2xl bg-white dark:bg-dark-card border border-slate-200 dark:border-dark-border hover:border-indigo-500/50 transition-all shadow-sm card-hover">
+          <div className="w-10 h-10 rounded-xl bg-sky-50 dark:bg-sky-950/60 border border-sky-200 dark:border-sky-800/60 flex items-center justify-center text-sky-600 dark:text-sky-400 mb-4">
+            <GitBranch className="w-5 h-5" />
+          </div>
+          <h3 className="text-base font-bold text-slate-900 dark:text-white mb-2">DevOps & Server</h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">Version control systems and Linux server administration.</p>
+          <div className="flex flex-wrap gap-1.5">
+            <span className="skill-tag">Git</span>
+            <span className="skill-tag">GitHub</span>
+            <span className="skill-tag">GitLab</span>
+            <span className="skill-tag">Bitbucket</span>
+            <span className="skill-tag font-semibold text-sky-600 dark:text-sky-400">Ubuntu Server</span>
+            <span className="skill-tag">CLI / Shell</span>
+          </div>
+        </div>
+
+        {/* Skill Card 6: Frontend Knowledge */}
+        <div className="p-6 rounded-2xl bg-white dark:bg-dark-card border border-slate-200 dark:border-dark-border hover:border-indigo-500/50 transition-all shadow-sm card-hover">
+          <div className="w-10 h-10 rounded-xl bg-pink-50 dark:bg-pink-950/60 border border-pink-200 dark:border-pink-800/60 flex items-center justify-center text-pink-600 dark:text-pink-400 mb-4">
+            <Layout className="w-5 h-5" />
+          </div>
+          <h3 className="text-base font-bold text-slate-900 dark:text-white mb-2">Frontend Foundation</h3>
+          <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">Capable of building and integrating clean client interfaces.</p>
+          <div className="flex flex-wrap gap-1.5">
+            <span className="skill-tag">HTML5</span>
+            <span className="skill-tag">CSS3</span>
+            <span className="skill-tag">JavaScript (ES6+)</span>
+            <span className="skill-tag">Bootstrap</span>
+            <span className="skill-tag">React.js</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  );
+}
