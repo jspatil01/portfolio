@@ -11,7 +11,7 @@ export default function Footer() {
           <span>Backend & Laravel Developer</span>
         </div>
         <div>
-          Built with React & Tailwind CSS • Linear Style • Surat, Gujarat
+          Surat, Gujarat
         </div>
         <a href="#hero" className="hover:text-indigo-600 dark:hover:text-white transition flex items-center gap-1">
           <span>Back to top</span>
