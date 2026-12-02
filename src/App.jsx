@@ -11,12 +11,12 @@ import Footer from './components/Footer';
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-800 dark:bg-dark-bg dark:text-slate-100 transition-colors duration-300 font-sans selection:bg-indigo-500 selection:text-white relative">
-      {/* Subtle Linear Grid Background */}
-      <div className="fixed inset-0 pointer-events-none z-0 opacity-40 dark:opacity-20 grid-pattern"></div>
+    <div className="min-h-screen bg-paper-bg text-paper-ink dark:bg-carbon-bg dark:text-carbon-ink transition-colors duration-300 font-sans selection:bg-copper-500 selection:text-white relative">
+      {/* Subtle Warm Editorial Blueprint Grid */}
+      <div className="fixed inset-0 pointer-events-none z-0 opacity-50 dark:opacity-25 grid-pattern"></div>
       
-      {/* Glowing ambient light orb */}
-      <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-tr from-indigo-500/20 via-purple-500/15 to-transparent blur-[120px] pointer-events-none z-0 animate-float-slow"></div>
+      {/* Warm Copper & Amber Ambient Light Orb */}
+      <div className="fixed top-0 left-1/2 -translate-x-1/2 w-[760px] h-[360px] bg-gradient-to-tr from-copper-500/20 via-amber-500/12 to-transparent blur-[130px] pointer-events-none z-0 animate-float-slow"></div>
 
       {/* Navigation */}
       <Navbar />
